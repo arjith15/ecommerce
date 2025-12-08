@@ -444,6 +444,7 @@ padding: 20px;
   /* Slider */
   .slider {
     width: 100%;
+    overflow: hidden;
   }
 
   .sliderItems {
@@ -569,4 +570,5 @@ padding: 20px;
     align-items: center;
   }
 }
+
 
