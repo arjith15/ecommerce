@@ -416,6 +416,8 @@ padding: 20px;
 }
 
 @media screen and (max-width: 480px) {
+    html, body { overflow-x: hidden; }
+}
   nav {
     padding: 15px 20px;
   }
@@ -570,5 +572,6 @@ padding: 20px;
     align-items: center;
   }
 }
+
 
 
